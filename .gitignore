@@ -1,0 +1,39 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Cross-language gRPC client examples (clients/) - generated stubs and
+# installed packages, not source
+/clients/python/generated/
+/clients/node/node_modules/
+
+# Python package (python/) - generated stubs and build output, not source
+/python/src/sauda/_proto/
+/python/dist/
+__pycache__/
+
+/.cargo/config.toml
+
+/.cache/
+/data/
+*.zip
+*.csv
+!tests/fixtures/**/*.csv
+
+# Secrets and local env
+.env
+.env.local
+
+# Editor / OS noise
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# VS Code: the shared config is committed, personal overrides are not
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
